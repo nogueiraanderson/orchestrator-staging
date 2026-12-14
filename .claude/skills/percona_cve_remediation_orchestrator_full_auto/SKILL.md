@@ -68,4 +68,8 @@ Run `image-tag-exists <image>:<tag>` for each changed tag. Use the result as fol
 4. Write `/work/out/pr-body.md`. Summarize the addressed Go IDs and fixes, then explain any behavior or dependency risks.
 5. End with a Markdown checklist of the checks you ran. Use one `- [x]` line per completed check under `## Checks`.
 
-Never claim tests you did not run. Jenkins adds its own measured results. Omit mentions, HTML, external links and folded sections.
+Use plain text for the title and explanation. Keep Go finding IDs, file paths and versions.
+Omit account mentions, issue numbers such as `#123` or `GH-123`, URLs, images and all links.
+This includes relative links and Markdown reference definitions inside lists or quotes.
+Write comparisons in words. Omit angle brackets, HTML and folded sections.
+List only checks you ran. Jenkins adds measured results and build links.
